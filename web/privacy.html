@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade · LandGPS</title>
+  <link rel="icon" href="/landmensure.png" type="image/png">
+  <link rel="stylesheet" href="/field-theme.css">
+  <link rel="stylesheet" href="/legal.css">
+</head>
+<body>
+  <main class="legal-card">
+    <header class="legal-brand"><img src="/landmensure.png" width="40" height="40" alt=""><strong>LandGPS</strong></header>
+    <h1>Política de Privacidade</h1>
+    <p>Esta política explica como o aplicativo LandGPS e o Painel Técnico tratam seus dados.</p>
+
+    <h2>Dados que usamos e por quê</h2>
+    <ul>
+      <li><strong>Conta.</strong> O e-mail e o identificador da conta permitem autenticação, recuperação de acesso e separação dos levantamentos entre usuários. O Supabase Auth verifica a senha. O painel mantém uma sessão temporária em um cookie criptografado e o Android guarda os tokens de sessão em armazenamento criptografado.</li>
+      <li><strong>Localização GNSS precisa.</strong> Com a permissão do Android, a localização é usada durante a coleta em primeiro plano para exibir a posição, registrar vértices e calcular área, perímetro e qualidade. Os vértices podem conter coordenadas, precisão e estatísticas da coleta. Você pode revogar a permissão nas configurações do Android. Isso impede novas coletas pelo GPS.</li>
+      <li><strong>Levantamentos.</strong> Os rascunhos e os projetos salvos no Android ficam no aparelho. Ao salvar um levantamento com o Pro ativo, o aplicativo tenta sincronizá-lo automaticamente com sua conta para revisão no painel. Isso inclui as coordenadas registradas, os nomes dos projetos e os dados de responsáveis ou clientes que você inserir. Ao importar um backup no painel para revisão local, o arquivo é lido no navegador.</li>
+      <li><strong>Assinatura.</strong> O serviço registra o plano, o estado da assinatura e os identificadores de cobrança necessários para confirmar acesso ao Pro e evitar duplicatas. Nos canais que oferecem o Stripe, os dados do pagamento são fornecidos diretamente ao Stripe.</li>
+    </ul>
+
+    <h2>Serviços que processam dados</h2>
+    <p>O Supabase hospeda autenticação e dados sincronizados. O Stripe processa pagamentos nos canais que oferecem essa opção e recebe os dados necessários para a cobrança. A Vercel hospeda o painel e estas páginas. Se você abrir um mapa, os serviços de tiles OpenStreetMap ou Esri recebem as solicitações de imagens da área exibida, incluindo dados técnicos da conexão. As transferências entre o aplicativo e os serviços hospedados usam HTTPS.</p>
+
+    <h2>Retenção e exclusão</h2>
+    <p>Os dados da conta e os levantamentos sincronizados ficam armazenados enquanto a conta é mantida. Ao concluir a exclusão, removemos a conta, levantamentos sincronizados, reservas e registros operacionais associados no LandGPS e cancelamos as assinaturas Stripe vinculadas. Registros fiscais ou de pagamentos podem ser mantidos pelo período necessário para cumprir obrigações aplicáveis ou tratar disputas. Backups, arquivos exportados e cópias em outros dispositivos devem ser removidos por quem os controla.</p>
+    <p>Para solicitar a exclusão, abra <strong>Conta → Privacidade e exclusão de conta</strong> no aplicativo ou fale com o atendimento. Você pode limpar os dados do aplicativo nas configurações do Android para descartar cópias locais.</p>
+
+    <h2>Contato e direitos sobre seus dados</h2>
+    <p>Para solicitar acesso, correção ou informações sobre o tratamento dos seus dados, fale com o <a href="https://wa.me/558881197489">atendimento do LandGPS</a>. Podemos verificar sua identidade antes de atender à solicitação.</p>
+    <p><a href="/">Voltar ao painel</a></p>
+  </main>
+</body>
+</html>

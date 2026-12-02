@@ -1,0 +1,17 @@
+{
+  "name": "landgps-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node scripts/dev.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4"
+  }
+}
